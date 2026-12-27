@@ -20,7 +20,7 @@ jobs:
         with:
           python-version: '3.12'
 
-      - uses: python/mypy@ad02a35e623d105ab7340f75558716bc09f8242e  # v2.4.1
+      - uses: python/mypy@f3fedbcd65d9552b0027ef959ee1633d8b5624c7  # v2.5.0
 
   coverage:
     runs-on: ubuntu-latest
