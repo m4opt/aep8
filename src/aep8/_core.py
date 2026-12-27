@@ -1,5 +1,5 @@
 from dataclasses import dataclass
-from typing import Literal
+from typing import Literal, cast
 from warnings import warn
 
 import numpy as np
@@ -179,12 +179,12 @@ class Model:
 
 
 models = {
-    (particle, solar): Model(particle, solar, geomag, flux)
+    (particle, solar): Model(cast(Particle, particle), cast(Solar, solar), geomag, flux)
     for particle, solar, geomag, flux in [
-        ["e", "min", geomag3, flux1],
-        ["e", "max", geomag3, flux2],
-        ["p", "min", geomag3, flux3],
-        ["p", "max", geomag4, flux4],
+        ("e", "min", geomag3, flux1),
+        ("e", "max", geomag3, flux2),
+        ("p", "min", geomag3, flux3),
+        ("p", "max", geomag4, flux4),
     ]
 }
 
