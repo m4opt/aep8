@@ -42,7 +42,7 @@ repos:
         additional_dependencies:
           - tomli
   - repo: https://github.com/trim21/pre-commit-mirror-meson
-    rev: v1.13.0
+    rev: v1.13.1
     hooks:
       - id: meson-fmt
         args: ['--inplace'] # format file in place
